@@ -33,7 +33,7 @@ jobs:
       - name: Collect static site files
         run: |
           mkdir -p _site
-          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude '*.py' ./ _site/
+          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' --exclude '*.py' --exclude '*.md' ./ _site/
           # every page must be present before we publish
           for page in index games business about contact privacy terms copyright data-deletion 404; do
             test -f "_site/$page.html" || { echo "missing _site/$page.html"; exit 1; }

@@ -3,6 +3,13 @@
 Static website for **CalmNest LLC**, a publisher of casual, hyper-casual and cozy
 mobile games. Deployed with GitHub Pages at <https://calmnestlife.com>.
 
+> **`SPEC.md` is the generative spec for this site.** It opens with a single YAML
+> `CONFIG` block (company, domain, emails, address, product, genres, platforms,
+> support hours, compliance baseline, theme, art prompts). Change that block and
+> follow `SPEC.md` §1 to generate a fully equivalent site for another company —
+> same design system, same page structure, same platform-compliance copy, same
+> deployment pipeline.
+
 ## Pages
 
 Source files are flat `.html` files; the published URLs are **extensionless**
