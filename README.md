@@ -1,6 +1,6 @@
 # CalmNest LLC — official website
 
-Static website for **CalmNest LLC**, a US publisher of casual, hyper-casual and cozy
+Static website for **CalmNest LLC**, a publisher of casual, hyper-casual and cozy
 mobile games. Deployed with GitHub Pages at <https://calmnestlife.com>.
 
 ## Pages
@@ -16,7 +16,7 @@ Source files are flat `.html` files; the published URLs are **extensionless**
 | `about.html` | `/about` | About Us (story, values, registered details) |
 | `contact.html` | `/contact` | Contact Us (support inboxes + form + FAQ) |
 | `privacy.html` | `/privacy` | Privacy Policy (incl. Google Play Data Safety mapping) |
-| `terms.html` | `/terms` | Terms of Service (IAA/IAP, refunds, US arbitration) |
+| `terms.html` | `/terms` | Terms of Service (IAA/IAP, refunds, arbitration) |
 | `copyright.html` | `/copyright` | Copyright Notice (DMCA notice / counter-notice) |
 | `data-deletion.html` | `/data-deletion` | Data Deletion Request instructions |
 | `404.html` | — | Not-found page |
@@ -43,7 +43,7 @@ images are served from this domain only.
   TikTok, Google Play and Apple all require a working deletion URL).
 * Advertising partners, opt-outs, `Limit Ad Tracking` and `Global Privacy
   Control` are documented; the site itself sets no cookies or trackers.
-* Terms cover IAA/IAP, store refunds, Colorado governing law and a US
+* Terms cover IAA/IAP, store refunds, Colorado governing law and an
   individual-arbitration agreement with a 30-day opt-out.
 * `CNAME` binds the custom domain; GitHub Pages "Enforce HTTPS" is enabled.
 
