@@ -1,0 +1,15 @@
+{
+  "name": "CalmNest LLC",
+  "short_name": "CalmNest",
+  "description": "CalmNest LLC publishes casual, hyper-casual and cozy mobile games on TapTap, TikTok, Facebook Mini Games, the App Store and Google Play.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFF7E6",
+  "theme_color": "#FFF7E6",
+  "lang": "en-US",
+  "icons": [
+    { "src": "/assets/img/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

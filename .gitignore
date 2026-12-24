@@ -1,0 +1,12 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Never commit private company documents (EIN letters, filings)
+*.pdf
+
+# Build / deploy scratch
+.cache/
+node_modules/
+_site/
