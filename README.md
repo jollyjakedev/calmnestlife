@@ -5,18 +5,21 @@ mobile games. Deployed with GitHub Pages at <https://calmnestlife.com>.
 
 ## Pages
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | Home |
-| `games.html` | Our Games (catalog + storefront availability, incl. `ttminis`) |
-| `business.html` | Our Business (scope, model, channels, markets, company facts) |
-| `about.html` | About Us (story, values, registered details) |
-| `contact.html` | Contact Us (support inboxes + form + FAQ) |
-| `privacy.html` | Privacy Policy (incl. Google Play Data Safety mapping) |
-| `terms.html` | Terms of Service (IAA/IAP, refunds, US arbitration) |
-| `copyright.html` | Copyright Notice (DMCA notice / counter-notice) |
-| `data-deletion.html` | Data Deletion Request instructions |
-| `404.html` | Not-found page |
+Source files are flat `.html` files; the published URLs are **extensionless**
+(GitHub Pages resolves `/privacy` to `privacy.html`).
+
+| Source file | Published URL | Purpose |
+| --- | --- | --- |
+| `index.html` | `/` | Home |
+| `games.html` | `/games` | Our Games (catalog + storefront availability, incl. `MiniGames`) |
+| `business.html` | `/business` | Our Business (scope, model, channels, markets, company facts) |
+| `about.html` | `/about` | About Us (story, values, registered details) |
+| `contact.html` | `/contact` | Contact Us (support inboxes + form + FAQ) |
+| `privacy.html` | `/privacy` | Privacy Policy (incl. Google Play Data Safety mapping) |
+| `terms.html` | `/terms` | Terms of Service (IAA/IAP, refunds, US arbitration) |
+| `copyright.html` | `/copyright` | Copyright Notice (DMCA notice / counter-notice) |
+| `data-deletion.html` | `/data-deletion` | Data Deletion Request instructions |
+| `404.html` | — | Not-found page |
 
 ## Structure
 
@@ -26,6 +29,7 @@ assets/
   js/main.js         nav toggle, scroll reveal, TOC spy, contact form -> mailto
   fonts/             self-hosted Baloo 2 + Nunito (SIL OFL 1.1)
   img/               generated cartoon artwork
+serve.py             local preview server with extensionless-URL mapping
 ```
 
 No build step, no framework, no analytics, no third-party requests. Fonts and
@@ -46,13 +50,21 @@ images are served from this domain only.
 ## Local preview
 
 ```bash
-python3 -m http.server 8080
+python3 serve.py          # http://localhost:8080/
 ```
+
+`serve.py` maps extensionless paths to their `.html` source, exactly like
+GitHub Pages does. The stock `python3 -m http.server` cannot do that and will
+404 on `/privacy`.
 
 ## Deploy
 
-Push to `main`; GitHub Pages serves the repository root. The custom domain
-requires the following DNS records at the registrar:
+**Every push to `main` publishes automatically.** `.github/workflows/pages.yml`
+collects the site into `_site`, verifies all ten pages are present, and deploys
+with `actions/deploy-pages`; the Pages site uses this workflow as its build
+source. Re-run it manually any time from the repo's **Actions** tab.
+
+The custom domain requires the following DNS records at the registrar:
 
 | Type | Name | Value |
 | --- | --- | --- |
